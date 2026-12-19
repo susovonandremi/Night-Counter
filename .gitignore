@@ -1,0 +1,12 @@
+# Roblox Studio lock & auto-recovery files
+*.rbxl.lock
+*.rbxlx.lock
+*.rbxm.lock
+*.rbxmx.lock
+
+# OS & editor temp files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.log
